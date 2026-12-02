@@ -37,3 +37,10 @@ Custom Home Assistant integration for Zen Controls via TPI Advanced over UDP (`p
 - Improve RGBWAF channel mapping
 - Add scene entities/services
 - Add diagnostics + repair flow for connectivity
+
+
+### 0.4.1 — Options-flow compatibility
+
+Fixed options setup on current Home Assistant versions, where `OptionsFlow.config_entry` is
+a read-only property. The integration retains the constructor-provided entry privately so
+editing scan options works without changing existing connections.
